@@ -1,0 +1,1 @@
+- Don't repeat steps the user has already completed; when they report a step is done but the problem persists, independently verify the actual state (live output, logs, screenshots) and investigate the root cause instead of restating the same instructions. Confidence: 0.6
