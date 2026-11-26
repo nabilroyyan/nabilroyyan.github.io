@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "id": 1,
+    "full_name": "Muhammad Nabil Royyan",
+    "role_title": "Web Developer & Network Engineer",
+    "headline": "Hi, Saya",
+    "bio": "Saya adalah lulusan Teknik Informatika yang memiliki minat besar dalam Programming dan Networking, terutama dalam pembuatan web dan merangkai jaringan komputer. Ketertarikan saya dalam bidang ini telah mendorong saya untuk terus belajar dan mengembangkan keterampilan saya di dunia teknologi yang sudah berlangsung selama lebih dari 4 tahun.",
+    "about_text": "Saya adalah lulusan Teknik Informatika yang berfokus pada pengembangan web dan perancangan jaringan komputer. Selama lebih dari 4 tahun, saya mengerjakan berbagai proyek mulai dari website profil sekolah, company profile, hingga aplikasi berbasis web. Saya senang mempelajari teknologi baru dan mengubahnya menjadi solusi yang bermanfaat.",
+    "hero_image": "/assets/foto-diri.png",
+    "cv_file": "",
+    "quote": "Kunci orang sukses adalah orang yang berani mencoba",
+    "quote_author": "Motivasi Hari Ini",
+    "stat_years": "4+",
+    "stat_projects": "20+",
+    "stat_clients": "10+",
+    "email": "",
+    "phone": "",
+    "location": ""
+  },
+  "tools": [
+    { "id": 1, "name": "Visual Studio Code", "category": "Code Editor", "description": "", "image": "/assets/tools/vscode.png", "sort_order": 1 },
+    { "id": 2, "name": "React JS", "category": "Framework", "description": "", "image": "/assets/tools/reactjs.png", "sort_order": 2 },
+    { "id": 3, "name": "Next JS", "category": "Framework", "description": "", "image": "/assets/tools/nextjs.png", "sort_order": 3 },
+    { "id": 4, "name": "Tailwind CSS", "category": "Framework", "description": "", "image": "/assets/tools/tailwind.png", "sort_order": 4 },
+    { "id": 5, "name": "Bootstrap", "category": "Framework", "description": "", "image": "/assets/tools/bootstrap.png", "sort_order": 5 },
+    { "id": 6, "name": "Javascript", "category": "Language", "description": "", "image": "/assets/tools/js.png", "sort_order": 6 },
+    { "id": 7, "name": "Node JS", "category": "Javascript Runtime", "description": "", "image": "/assets/tools/nodejs.png", "sort_order": 7 },
+    { "id": 8, "name": "Github", "category": "Repository", "description": "", "image": "/assets/tools/github.png", "sort_order": 8 },
+    { "id": 9, "name": "Adobe Illustrator", "category": "Design App", "description": "", "image": "/assets/tools/ai.png", "sort_order": 9 },
+    { "id": 10, "name": "Canva", "category": "Design App", "description": "", "image": "/assets/tools/canva.png", "sort_order": 10 },
+    { "id": 11, "name": "Figma", "category": "Design App", "description": "", "image": "/assets/tools/figma.png", "sort_order": 11 }
+  ],
+  "projectCategories": [
+    { "id": 1, "name": "Web Development", "sort_order": 1 },
+    { "id": 2, "name": "Networking", "sort_order": 2 },
+    { "id": 3, "name": "Mobile App", "sort_order": 3 }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Website Sekolah",
+      "slug": "website-sekolah",
+      "category": "Web Development",
+      "description": "Website profil sekolah yang menampilkan informasi, berita, dan galeri kegiatan.",
+      "long_description": "Website profil sekolah yang menampilkan informasi sekolah, berita terbaru, dan galeri kegiatan dengan tampilan responsif.",
+      "image": "/assets/proyek/proyek1.webp",
+      "demo_link": "",
+      "github_link": "",
+      "year": "",
+      "featured": 1,
+      "sort_order": 1,
+      "tech": ["HTML", "CSS", "Javascript", "AOS"]
+    },
+    {
+      "id": 2,
+      "title": "Company Profile",
+      "slug": "company-profile",
+      "category": "Web Development",
+      "description": "Website company profile dengan halaman produk, layanan, dan galeri.",
+      "long_description": "Website company profile yang menampilkan profil perusahaan, layanan, produk, serta galeri foto dengan slider dan lightbox.",
+      "image": "/assets/proyek/proyek2.webp",
+      "demo_link": "",
+      "github_link": "",
+      "year": "",
+      "featured": 0,
+      "sort_order": 2,
+      "tech": ["HTML", "CSS", "Javascript", "AOS", "Swiper", "Lightbox Gallery"]
+    },
+    {
+      "id": 3,
+      "title": "Web Pernikahan 2.0",
+      "slug": "web-pernikahan-2-0",
+      "category": "Web Development",
+      "description": "Website undangan pernikahan digital dengan animasi halus.",
+      "long_description": "Website undangan pernikahan digital yang dibangun dengan Vite, ReactJS, dan TailwindCSS, lengkap dengan animasi saat halaman di-scroll.",
+      "image": "/assets/proyek/proyek3.webp",
+      "demo_link": "",
+      "github_link": "",
+      "year": "",
+      "featured": 1,
+      "sort_order": 3,
+      "tech": ["Vite", "ReactJS", "TailwindCSS", "AOS"]
+    },
+    {
+      "id": 4,
+      "title": "Website Course",
+      "slug": "website-course",
+      "category": "Web Development",
+      "description": "Platform kursus online dengan katalog kelas dan halaman materi.",
+      "long_description": "Website kursus online yang menampilkan katalog kelas, detail materi, dan informasi pengajar menggunakan ReactJS dan Bootstrap.",
+      "image": "/assets/proyek/proyek4.webp",
+      "demo_link": "",
+      "github_link": "",
+      "year": "",
+      "featured": 0,
+      "sort_order": 4,
+      "tech": ["Vite", "ReactJS", "Bootstrap", "AOS"]
+    },
+    {
+      "id": 5,
+      "title": "Web Portfolio",
+      "slug": "web-portfolio",
+      "category": "Web Development",
+      "description": "Website portofolio pribadi untuk menampilkan profil dan karya.",
+      "long_description": "Website portofolio pribadi yang menampilkan profil, keahlian, dan daftar proyek dengan layout bersih dan responsif.",
+      "image": "/assets/proyek/proyek5.webp",
+      "demo_link": "",
+      "github_link": "",
+      "year": "",
+      "featured": 0,
+      "sort_order": 5,
+      "tech": ["HTML", "CSS", "Javascript", "Bootstrap"]
+    },
+    {
+      "id": 6,
+      "title": "Company Profile 2.0",
+      "slug": "company-profile-2-0",
+      "category": "Web Development",
+      "description": "Versi modern website company profile dengan animasi Framer Motion.",
+      "long_description": "Versi terbaru website company profile yang dibangun ulang menggunakan NextJS, TailwindCSS, dan Framer Motion untuk animasi yang lebih halus.",
+      "image": "/assets/proyek/proyek6.webp",
+      "demo_link": "",
+      "github_link": "",
+      "year": "",
+      "featured": 0,
+      "sort_order": 6,
+      "tech": ["NextJS", "TailwindCSS", "Framer Motion"]
+    },
+    {
+      "id": 7,
+      "title": "Web SAKSI SMK Negeri 1 Sumenep",
+      "slug": "web-saksi-smk-negeri-1-sumenep",
+      "category": "Web Development",
+      "description": "WEB SAKSI adalah aplikasi berbasis web untuk memudahkan pendataan absensi dan pencatatan pelanggaran siswa.",
+      "long_description": "WEB SAKSI adalah sebuah aplikasi berbasis web yang dirancang untuk memudahkan proses pendataan dalam absensi dan pencatatan pelanggaran.",
+      "image": "/assets/image/logo-smk.png",
+      "demo_link": "",
+      "github_link": "",
+      "year": "2024",
+      "featured": 1,
+      "sort_order": 7,
+      "tech": ["JS", "Node.js", "PHP", "Laravel 11"]
+    }
+  ],
+  "socials": [
+    { "id": 1, "platform": "GitHub", "url": "https://github.com/", "icon": "ri-github-fill", "sort_order": 1 },
+    { "id": 2, "platform": "LinkedIn", "url": "https://www.linkedin.com/", "icon": "ri-linkedin-fill", "sort_order": 2 },
+    { "id": 3, "platform": "Instagram", "url": "https://www.instagram.com/", "icon": "ri-instagram-line", "sort_order": 3 },
+    { "id": 4, "platform": "Email", "url": "mailto:", "icon": "ri-mail-line", "sort_order": 4 }
+  ],
+  "experiences": [
+    {
+      "id": 1,
+      "title": "Programming & Web Development",
+      "organization": "Belajar Mandiri & Freelance",
+      "start_year": "",
+      "end_year": "Sekarang",
+      "description": "Mendalami pengembangan web modern serta mengerjakan berbagai proyek website secara mandiri.",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "title": "Networking",
+      "organization": "Belajar Mandiri & Praktik",
+      "start_year": "",
+      "end_year": "Sekarang",
+      "description": "Mempelajari dan mempraktikkan perancangan serta konfigurasi jaringan komputer.",
+      "sort_order": 2
+    }
+  ]
+}
